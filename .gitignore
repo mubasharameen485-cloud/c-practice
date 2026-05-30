@@ -1,0 +1,17 @@
+
+*.o
+
+*.out
+
+*.exe
+
+*.a
+
+*.so
+
+*.log
+
+.vscode/
+
+build/
+
